@@ -217,3 +217,10 @@ Use Wayfinder to generate TypeScript functions for Laravel routes. Import from `
 - **Domain Knowledge**: Consult `docs/domain.md` for canonical ubiquitous language and durable business invariants before designing or editing domain code.
 - **Architecture Decision Records**: Consult `docs/decisions/` for recorded architectural trade-offs and scaffolding decisions.
 - **Operational Runbooks**: Consult `docs/runbooks/` for local setup, demo resets, quality gates, and known environment gotchas.
+
+## Agent Preferences
+
+- **Project Tracking (Trello)**: Track all spec-driven work on the `php-laravel-demo` Trello board (`https://trello.com/b/NmH1ojKi/php-laravel-demo`, workspace `CodeType Systems`) via the Trello MCP server, using its columns: `Backlog`, `Refinement`, `To Do`, `In Progress`, `Testing`, and `Done 🎉`.
+- **Trello Card Titles**: Always prefix every Trello card title with its backlog ID in square brackets (for example, `[B12] Short title`), and keep that ID unchanged when the title is edited or the card moves between lists.
+- **Two-Way Sync with Spec-Driven Workflow**: Keep Trello cards synchronized with local spec-driven workflow artifacts at every phase transition—move cards across columns as items progress from backlog discovery and refinement through specification, implementation, review/testing, and completion, and link Trello card URLs from local specs/plans for traceability.
+- **Trello Native Checklists**: Always use Trello native checklists (via `trelloWriteChecklist`) rather than plain Markdown checkbox lists in card descriptions when recording acceptance criteria, task breakdowns, or any other checklists on Trello cards, and check items off as they are verified.
