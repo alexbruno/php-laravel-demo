@@ -1,0 +1,152 @@
+{
+    "skills": {
+        "agent-preferences": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "41d57f2a4fa8916dced3aa7eeaf68617174b079be4ed00c10fa285faad4468d9",
+            "skillPath": "skills/agent-preferences/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "architect": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "177fb993d04f56d5822cd1c528b6033f329052caea0064678fcb4c0e11a1261b",
+            "skillPath": "skills/architect/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "changelog-management": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "6d637ab40ac3766d895566a3faf1408f29b7e7c3350a52ddff0848d1c20d6d2e",
+            "skillPath": "skills/changelog-management/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "code-review": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "78f5504f0de16ff3aea2bcfc0ecfb00c3042051b3e2d7b595e7ed99d38687446",
+            "skillPath": "skills/code-review/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "code-simplification": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "769c2e95628cfd9928ec362ec5c065919206db7aa00d59c567162948d0d4d090",
+            "skillPath": "skills/code-simplification/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "codebase-indexing": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "a27f8d61c61506e92820b51075e1976091ed5cfa19e1f321fc5eb698e3a68a68",
+            "skillPath": "skills/codebase-indexing/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "decision-records": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "98d5afcaff6b44b5d02fddb12438ef3a2490215b29a6944cb1803d498449d748",
+            "skillPath": "skills/decision-records/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "developer": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "05239e4bd9c60519d935923bfaf2edd06fb9cfa7e853e7d0ad83cf43d210535d",
+            "skillPath": "skills/developer/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "domain-knowledge": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "348b1d337008805e1e00f0c8f75498a1f6d69354712d81adef0605e39992d847",
+            "skillPath": "skills/domain-knowledge/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "environment-preflight": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "e9128cb66465dee9cdceecf36208238368dff2aa38d8d49dc97c04b44fed7e80",
+            "skillPath": "skills/environment-preflight/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "error-to-guardrail": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "1e4627e415ae332079af5efd8954436b096f458fed91fdc3e14e73d9084e4e87",
+            "skillPath": "skills/error-to-guardrail/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "incremental-implementation": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "a2e8effdf1018aeb5d52edf10a87ab22f8a583359aeb7f187de6a557ef04e8b2",
+            "skillPath": "skills/incremental-implementation/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "npm-version-management": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "459c2508075824070069e4ea0c5a46f6743c579afdf161db16204d3c4b42432f",
+            "skillPath": "skills/npm-version-management/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "operational-runbooks": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "262901d53620b8b80fffc03396e356eab2b067a31da2056010077a71b91596ef",
+            "skillPath": "skills/operational-runbooks/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "planning-and-task-breakdown": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "39587550da4f40ed75bb63ce468e4d532a6b7a0d4d4c462616e149b618385673",
+            "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "product-owner": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "7e80cf6699c8dbef411d0e063adf22752970f72ba4dc0c515e3210349c1c0890",
+            "skillPath": "skills/product-owner/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "software-audit": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "73b9ead050ae54a77226d831a88e2fda493765c9d7e9302f08ab869dd82ef492",
+            "skillPath": "skills/software-audit/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "spec-driven-workflow": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "1febc5d61e8f7f888c30d8be8a085d724a257b79ffa994d6911aaffb79a50d02",
+            "skillPath": "skills/spec-driven-workflow/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "systematic-debugging": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "0baeef9fa6a0c8ed3fd4dc64a41c395f22b29e2f910953a8990bff8d1d5d1bd2",
+            "skillPath": "skills/systematic-debugging/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "unfamiliar-stack-onboarding": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "b22cecae4d13468b8a9aac8cae3373646c03adc53af36dfb2ac3fe9acd8e6c4c",
+            "skillPath": "skills/unfamiliar-stack-onboarding/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        },
+        "verification-and-testing": {
+            "commit": "79487eaf17af06bf3d5b6e477f6470153359fb18",
+            "computedHash": "b682ac559b18aa7565ac21fa3015e71563891875549d3fda404f59fc6b69f7c2",
+            "skillPath": "skills/verification-and-testing/SKILL.md",
+            "source": "alexbruno/dev-skills",
+            "sourceType": "github"
+        }
+    },
+    "version": 2
+}
